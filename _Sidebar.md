@@ -1,6 +1,3 @@
 * [Home](Home)
-* [API Reference](API-Reference)
-* [Configuration](Configuration)
-* [Node Discovery](Node-Discovery)
-* [Lifecycle](Lifecycle)
-* [Error Mapping](Errors)
+* [Java 开发指南](Java)
+* [Node.js 开发指南](Node.js)
